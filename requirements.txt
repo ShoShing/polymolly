@@ -1,0 +1,10 @@
+httpx>=0.27
+streamlit>=1.39
+pandas>=2.2
+python-dotenv>=1.0
+APScheduler>=3.10
+python-telegram-bot>=21
+rapidfuzz>=3.10
+fredapi>=0.5
+pydantic>=2.9
+plotly>=5.24
